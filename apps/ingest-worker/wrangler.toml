@@ -16,7 +16,7 @@ crons = ["*/5 * * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "atg-ingest-buffer"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "02cdc34b-441f-4d20-b3da-916ef6ad8a24"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
@@ -25,4 +25,4 @@ bucket_name = "atg-raw-archive"
 
 [[kv_namespaces]]
 binding = "ATG_KV"
-id = "00000000000000000000000000000000"
+id = "102d10f3224e46cdb90bb93ca34cccd9"
