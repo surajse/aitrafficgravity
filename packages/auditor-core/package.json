@@ -1,0 +1,38 @@
+{
+  "name": "@aitrafficgravity/auditor-core",
+  "version": "1.5.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Deterministic AI readiness auditor core with Undici IP-pinned SSRF protection, robots.txt analyzer, pure-JS Markdown token estimator, and 0-100 Gravity Score rubric (MIT).",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aitrafficgravity/bot-registry": "workspace:*",
+    "@aitrafficgravity/shared": "workspace:*",
+    "linkedom": "0.18.15",
+    "turndown": "7.2.5",
+    "undici": "8.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/turndown": "5.0.6",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

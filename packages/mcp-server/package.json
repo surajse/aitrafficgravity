@@ -1,0 +1,40 @@
+{
+  "name": "@aitrafficgravity/mcp-server",
+  "version": "1.5.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "AI Traffic Gravity MCP server exposing SSRF-hardened domain auditing, robots.txt checking, Markdown savings estimation, and collector snippet generation (MIT).",
+  "bin": {
+    "aitrafficgravity-mcp": "./dist/bin.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aitrafficgravity/auditor-core": "workspace:*",
+    "@aitrafficgravity/bot-registry": "workspace:*",
+    "@aitrafficgravity/shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

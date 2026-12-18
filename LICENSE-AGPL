@@ -1,0 +1,24 @@
+GNU AFFERO GENERAL PUBLIC LICENSE — Version 3, 19 November 2007
+(Applies strictly to /apps/*, including /apps/web and /apps/ingest-worker)
+
+Copyright (c) 2026 AI Traffic Gravity (aitrafficgravity.com)
+
+This portion of the AI Traffic Gravity repository (/apps/*) is free software:
+you can redistribute it and/or modify it under the terms of the GNU Affero
+General Public License as published by the Free Software Foundation, either
+version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU Affero General Public License for more details.
+
+Full canonical license text:
+https://www.gnu.org/licenses/agpl-3.0.txt
+
+Commercial Dual-Licensing / AGPL Exemption:
+Organizations requiring a proprietary commercial license exemption for /apps/*
+(for example, self-hosted enterprise deployments without AGPL-3.0 copyleft
+obligations) may purchase a commercial license key via aitrafficgravity.com.
+All /packages/* and /skills/* directories remain independently MIT-licensed
+under LICENSE-MIT, and /ee/* remains proprietary under LICENSE-EE.

@@ -1,0 +1,34 @@
+{
+  "name": "@aitrafficgravity/collector-node",
+  "version": "0.5.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Node.js Express/Hono/Fastify collector with 25-event / 5-second in-memory micro-batching and graceful SIGTERM flush (MIT, fail-open).",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aitrafficgravity/bot-registry": "workspace:*"
+  },
+  "devDependencies": {
+    "@aitrafficgravity/shared": "workspace:*",
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

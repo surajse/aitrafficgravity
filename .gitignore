@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.turbo/
+.wrangler/
+coverage/
+*.tsbuildinfo
+
+# Environment & local secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+.env.production
+mcp_config.json
+.dev.vars
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test artifacts
+playwright-report/
+test-results/

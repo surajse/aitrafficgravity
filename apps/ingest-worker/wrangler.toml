@@ -1,0 +1,28 @@
+# AI Traffic Gravity — Cloudflare Workers Paid ($5/mo) Configuration
+# Workers Paid provides 30s default CPU (up to 300s) and 50M D1 writes/mo,
+# required for the 5-minute D1 -> Neon + R2 gzip rollup cron.
+
+name = "atg-ingest-worker"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[limits]
+cpu_ms = 30000
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "atg-ingest-buffer"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "ARCHIVE_BUCKET"
+bucket_name = "atg-raw-archive"
+
+[[kv_namespaces]]
+binding = "ATG_KV"
+id = "00000000000000000000000000000000"

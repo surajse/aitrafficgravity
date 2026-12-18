@@ -1,0 +1,26 @@
+{
+  "name": "@aitrafficgravity/ingest-worker",
+  "private": true,
+  "version": "0.5.0",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "description": "Cloudflare Workers Paid edge ingestion service with D1 JSON blob-batching, KV spend-cap shedding, and 3-tier bot verification (AGPL-3.0).",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@aitrafficgravity/bot-registry": "workspace:*",
+    "@aitrafficgravity/shared": "workspace:*",
+    "@neondatabase/serverless": "1.2.2",
+    "hono": "5.0.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261217.1",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

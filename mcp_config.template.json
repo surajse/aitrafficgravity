@@ -1,0 +1,96 @@
+{
+  "_comment": "Copy to Google Antigravity 2 MCP config. Keep only 5-6 servers active per phase (see 05_MCP_PROVIDERS_AND_TOOLING_GUIDE.md). NEVER commit real tokens.",
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    },
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_SCOPED_GITHUB_PAT"
+      }
+    },
+    "cloudflare": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cloudflare/mcp-server-cloudflare",
+        "run",
+        "YOUR_CLOUDFLARE_ACCOUNT_ID"
+      ],
+      "env": {
+        "CLOUDFLARE_API_TOKEN": "YOUR_SCOPED_CLOUDFLARE_DEV_TOKEN"
+      }
+    },
+    "neon": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@neondatabase/mcp-server-neon",
+        "start",
+        "YOUR_NEON_DEV_API_KEY"
+      ]
+    },
+    "upstash": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/mcp-server",
+        "run",
+        "YOUR_UPSTASH_EMAIL",
+        "YOUR_UPSTASH_API_KEY"
+      ]
+    },
+    "stripe-test-only": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@stripe/mcp",
+        "--tools=all"
+      ],
+      "env": {
+        "STRIPE_SECRET_KEY": "rk_test_YOUR_STRIPE_RESTRICTED_TEST_KEY"
+      }
+    },
+    "fetch": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-fetch"
+      ]
+    },
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shadcn@latest",
+        "mcp"
+      ]
+    },
+    "hostinger": {
+      "url": "https://mcp.hostinger.com"
+    }
+  }
+}
